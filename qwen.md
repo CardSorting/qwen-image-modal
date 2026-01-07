@@ -1,0 +1,1 @@
+https://huggingface.co/Qwen/Qwen-Image-2512
